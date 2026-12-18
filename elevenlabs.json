@@ -1,0 +1,9 @@
+{
+  "client_id": "https://0xjantoko.github.io/dsh-mcp-oauth-client/elevenlabs.json",
+  "client_name": "DeepSeek Harness",
+  "client_uri": "https://github.com/0xjantoko/dsh-mcp-oauth-client",
+  "redirect_uris": ["http://localhost:51001/oauth/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
